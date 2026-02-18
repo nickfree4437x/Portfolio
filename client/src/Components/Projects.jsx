@@ -162,7 +162,7 @@ const Projects = () => {
       tech: ["React.js", "Node.js", "Express.js", "Socket.io", "MongoDB"],
       image: "/projects/chat-app.png",
       github: "https://github.com/nickfree4437x/realtime-chat",
-      demo: "https://realtime-chat-five-omega.vercel.app",
+      demo: "https://realtime-chat-beta-eight.vercel.app",
       features: [
         "Secure login/signup with JWT",
         "Passwords hashed using bcrypt",
@@ -171,19 +171,20 @@ const Projects = () => {
       ]
     },
     {
-      title: "Leaderboard System",
-      description: "I developed a dynamic Leaderboard System that allows users to claim random points, get ranked in real-time.",
-      tech: ["React.js", "Node.js", "Express.js", "Tailwind CSS", "MongoDB"],
-      image: "/projects/leaderboard.png",
-      github: "https://github.com/nickfree4437x/leaderboard-system",
-      demo: "https://leaderboard-system-beta.vercel.app",
+      title: "Scoreazy Landing Page",
+      description: "Designed and developed a responsive landing page for Scoreazy using HTML, CSS, and JavaScript. The page highlights key offerings with a clean UI, smooth interactions, and performance-focused design, optimized for different screen sizes.",
+      tech: ["HTML5", "CSS3", "JavaScript", "Netlify"],
+      image: "/projects/scoreazy.png", // apni image ka path yahan daalna
+      github: "https://github.com/nickfree4437x/scoreazy-landing-page", // agar repo hai
+      demo: "https://effortless-heliotrope-c10e28.netlify.app",
       features: [
-        "Secure login/signup with JWT",
-        "Passwords hashed using bcrypt",
-        "Messages delivered instantly using Socket.io",
-        "Users can see if their message has been viewed"
+        "Fully responsive landing page for desktop and mobile",
+        "Clean and modern UI with proper layout and spacing",
+        "Optimized performance and fast loading",
+        "Deployed on Netlify with live preview",
+        "Reusable sections and structured HTML/CSS"
       ]
-    },
+    }
   ];
 
   const visibleProjects = showAll ? [...projects, ...moreProjects] : projects;

@@ -189,7 +189,7 @@ const Hero = () => {
                 boxShadow: "0 0 15px rgba(34, 211, 238, 0.4)"
               }}
               whileTap={{ scale: 0.95 }}
-              href="https://drive.google.com/file/d/14G1wl3Ms6XyptJrmNqb074yVRlaeeNai/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1tew7oaa8j596v8KgJaqo9lDHchVgtb7_/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3.5 no-underline bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-lg font-medium hover:shadow-lg hover:shadow-cyan-500/30 transition-all duration-300 flex items-center gap-3 group"
@@ -221,7 +221,7 @@ const Hero = () => {
               {[
                 { icon: <FaGithub />, href: "https://github.com/nickfree4437x", label: "GitHub" },
                 { icon: <FaLinkedin />, href: "https://www.linkedin.com/in/vishalkumarji/", label: "LinkedIn" },
-                { icon: <FaEnvelope />, href: "vishalsaini5678niwarkhas@gmail.com", label: "Email" },
+                { icon: <FaEnvelope />, href: "https://vishalsaini5678niwarkhas@gmail.com", label: "Email" },
                 { icon: <FaTwitter />, href: "https://twitter.com/@sainivishal512", label: "Twitter" }
               ].map((social, index) => (
                 <motion.a

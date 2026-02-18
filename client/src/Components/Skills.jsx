@@ -18,9 +18,19 @@ import {
   SiDocker,
   SiFirebase,
   SiVercel,
-  SiMysql
+  SiMysql,
+  SiBootstrap, 
+  SiCanva,
+  SiFigma,
+  SiPostgresql, 
+  SiApollographql, 
+  SiPrisma,
+  SiWordpress 
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
+import { SiOpenai } from "react-icons/si"; // for ChatGPT icon
+import { TbBrandOpenai } from "react-icons/tb"; // alternate ChatGPT icon
+
 
 const Skills = () => {
   const skills = {
@@ -32,7 +42,10 @@ const Skills = () => {
       { name: "React.js", icon: <FaReact className="text-cyan-500" />, level: 90 },
       { name: "Next.js", icon: <SiNextdotjs className="text-white" />, level: 80 },
       { name: "Tailwind CSS", icon: <SiTailwindcss className="text-cyan-400" />, level: 88 },
-      { name: "Redux", icon: <SiRedux className="text-purple-500" />, level: 85 }
+      { name: "Redux", icon: <SiRedux className="text-purple-500" />, level: 85 },
+      { name: "Bootstrap", icon: <SiBootstrap className="text-purple-600" />, level: 82 },
+      { name: "Canva", icon: <SiCanva className="text-blue-400" />, level: 75 },
+      { name: "Figma", icon: <SiFigma className="text-pink-500" />, level: 78 },
     ],
     "Backend Expertise": [
       { name: "Node.js", icon: <FaNodeJs className="text-green-500" />, level: 88 },
@@ -41,18 +54,26 @@ const Skills = () => {
       { name: "Laravel", icon: <FaLaravel className="text-red-500" />, level: 75 },
       { name: "MySQL", icon: <SiMysql className="text-blue-400" />, level: 82 },
       { name: "MongoDB", icon: <SiMongodb className="text-green-600" />, level: 82 },
+      { name: "PostgreSQL", icon: <SiPostgresql className="text-blue-600" />, level: 80 },
       { name: "GraphQL", icon: <SiGraphql className="text-pink-500" />, level: 75 },
+      { name: "Apollo Server", icon: <SiApollographql className="text-indigo-500" />, level: 72 }, // ✅ added
+      { name: "Prisma ORM", icon: <SiPrisma className="text-white" />, level: 78 },  
       { name: "REST API", icon: <FaDatabase className="text-blue-400" />, level: 90 }
     ],
     "DevOps & Tools": [
       { name: "Git", icon: <SiGit className="text-orange-500" />, level: 90 },
       { name: "GitHub", icon: <SiGithub className="text-gray-100" />, level: 85 },
-      { name: "Docker", icon: <SiDocker className="text-blue-400" />, level: 70 },
+
       { name: "Firebase", icon: <SiFirebase className="text-yellow-500" />, level: 75 },
       { name: "Vercel", icon: <SiVercel className="text-white" />, level: 80 },
       { name: "Vite", icon: <SiVite className="text-yellow-500" />, level: 80 },
       { name: "Postman", icon: <SiPostman className="text-orange-400" />, level: 85 },
-      { name: "VS Code", icon: <VscVscode className="text-blue-500" />, level: 95 }
+      { name: "VS Code", icon: <VscVscode className="text-blue-500" />, level: 95 },
+
+      // ✅ Newly added
+      { name: "ChatGPT", icon: <TbBrandOpenai className="text-emerald-400" />, level: 85 },
+      { name: "DeepSeek", icon: <TbBrandOpenai  className="text-purple-400" />, level: 70 },
+      { name: "WordPress", icon: <SiWordpress className="text-blue-500" />, level: 75 },
     ]
   };
 
