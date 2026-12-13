@@ -32,7 +32,7 @@ const Navbar = () => {
     { name: "Home", path: "#home", icon: <FiCode className="mr-2" /> },
     { name: "About", path: "#about", icon: <FiUser className="mr-2" /> },
     { name: "Skills", path: "#skills", icon: <FiTool className="mr-2" /> },
-    { name: "Projects", path: "#projects", icon: <FiLayers className="mr-2" /> },
+    { name: "Experience", path: "#projects", icon: <FiLayers className="mr-2" /> },
     { name: "Contact", path: "#contact", icon: <FiMail className="mr-2" /> }
   ];
 

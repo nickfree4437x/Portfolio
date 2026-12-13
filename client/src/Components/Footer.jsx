@@ -64,7 +64,7 @@ const Footer = () => {
               href="#projects"
               className="text-gray-400 no-underline hover:text-cyan-400 transition-colors text-sm font-medium"
             >
-              Projects
+              Experience
             </motion.a>
             <motion.a
               whileHover={{ y: -3 }}
