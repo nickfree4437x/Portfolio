@@ -11,7 +11,7 @@ const educationData = [
     icon: "🎓",
     description: "Specialized in AI/ML with a CGPA of 8.32/10, focusing on intelligent systems and data-driven solutions.",
     highlights: [
-      "Recipient of Academic Excellence Scholarship",
+      "Secured 2nd Position in Hack-In-Win 24 Hours Hackathon",
       "Hands-on experience with Python, Machine Learning, Deep Learning, and NLP",
       "Lead developer for college AI/ML club and organized tech workshops"
     ],
@@ -25,7 +25,7 @@ const educationData = [
     icon: "📚",
     description: "Scored 78% in UP Board examinations with distinction in Mathematics and Physics.",
     highlights: [
-      "1st School Topper in Mathematics",
+      "Secured 1st Position in General knowledge Competition at District Level",
       "Having a strong foundation in Physics and Chemistry",
       "Head of Student Council"
     ],
