@@ -5,11 +5,11 @@ import { useInView } from "framer-motion";
 const educationData = [
   {
     degree: "Bachelor of Technology (B.Tech)",
-    stream: "Computer Science & Engineering (AI/ML)",
+    stream: "AI/ML",
     college: "CGC University, Mohali",
     year: "2021 - 2025",
     icon: "🎓",
-    description: "Specialized in AI/ML with a CGPA of 7.5/10, focusing on intelligent systems and data-driven solutions.",
+    description: "Specialized in AI/ML with a CGPA of 8.32/10, focusing on intelligent systems and data-driven solutions.",
     highlights: [
       "Recipient of Academic Excellence Scholarship",
       "Hands-on experience with Python, Machine Learning, Deep Learning, and NLP",

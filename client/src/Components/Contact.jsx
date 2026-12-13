@@ -178,7 +178,7 @@ const Contact = () => {
                   <div>
                     <h4 className="text-gray-400 text-xs sm:text-sm font-medium">Current Location</h4>
                     <p className="text-white text-sm sm:text-base">
-                      Haryana, India
+                      Gurugram, Haryana
                     </p>
                   </div>
                 </motion.div>
