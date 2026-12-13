@@ -41,7 +41,7 @@ const Footer = () => {
             className="text-center md:text-left"
           >
             <p className="text-sm">
-              &copy; {new Date().getFullYear()} <span className="text-cyan-400 font-semibold">Vishal Kumar</span>. All rights reserved.
+              &copy; {new Date().getFullYear()} <span className="text-cyan-400 font-semibold">Aniket Kumar</span>. All rights reserved.
             </p>
           </motion.div>
 
@@ -84,7 +84,7 @@ const Footer = () => {
           >
             <motion.a
               whileHover={{ y: -3 }}
-              href="https://github.com/nickfree4437x"
+              href="https://github.com/aniket972037"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-cyan-400 transition-colors"
@@ -94,7 +94,7 @@ const Footer = () => {
             </motion.a>
             <motion.a
               whileHover={{ y: -3 }}
-              href="https://www.linkedin.com/in/vishalkumarji/"
+              href="https://www.linkedin.com/in/aniket9720"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-cyan-400 transition-colors"
@@ -104,17 +104,7 @@ const Footer = () => {
             </motion.a>
             <motion.a
               whileHover={{ y: -3 }}
-              href="https://twitter.com/@sainivishal512"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-400 hover:text-cyan-400 transition-colors"
-              aria-label="Twitter"
-            >
-              <FaTwitter />
-            </motion.a>
-            <motion.a
-              whileHover={{ y: -3 }}
-              href="mailto:your.email@example.com"
+              href="mailto:ncha67689@gmail.com"
               className="text-gray-400 hover:text-cyan-400 transition-colors"
               aria-label="Email"
             >

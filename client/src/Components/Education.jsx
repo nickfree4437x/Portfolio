@@ -5,27 +5,27 @@ import { useInView } from "framer-motion";
 const educationData = [
   {
     degree: "Bachelor of Technology (B.Tech)",
-    stream: "Information Technology",
-    college: "I K Gujral Punjab Technical University",
-    year: "2022 - 2026",
+    stream: "Computer Science & Engineering (AI/ML)",
+    college: "CGC University, Mohali",
+    year: "2021 - 2025",
     icon: "🎓",
-    description: "Specialized in Computer Science Engineering and Information Technology with a CGPA of 7.5/10.",
+    description: "Specialized in AI/ML with a CGPA of 7.5/10, focusing on intelligent systems and data-driven solutions.",
     highlights: [
       "Recipient of Academic Excellence Scholarship",
-      "Hands on experience with various programming languages and software development tools",
-      "Lead developer for college AI club"
+      "Hands-on experience with Python, Machine Learning, Deep Learning, and NLP",
+      "Lead developer for college AI/ML club and organized tech workshops"
     ],
     color: "from-purple-500 to-indigo-600"
   },
   {
     degree: "Higher Secondary (12th)",
     stream: "Science (PCM)",
-    college: "Vidya Niketan Inter College",
+    college: "R.S Inter College",
     year: "2018 - 2020",
     icon: "📚",
-    description: "Scored 77.8 in UP Board examinations with distinction in Mathematics and Physics.",
+    description: "Scored 78% in UP Board examinations with distinction in Mathematics and Physics.",
     highlights: [
-      "2nd School Topper in Mathematics",
+      "1st School Topper in Mathematics",
       "Having a strong foundation in Physics and Chemistry",
       "Head of Student Council"
     ],
@@ -37,7 +37,7 @@ const educationData = [
     college: "Kameshwar Intermediate College",
     year: "Completed in 2018",
     icon: "🏫",
-    description: "Achieved 85.50% in UP Board examinations with A1 grade in all subjects.",
+    description: "Achieved 86% in UP Board examinations with A1 grade in all subjects.",
     highlights: [
       "Perfect score in Mathematics and Science",
       "Winner of Inter-School Quiz Competition",
@@ -86,10 +86,10 @@ const Education = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <span className="inline-block py-1.5 px-4 mb-4 text-sm font-medium text-cyan-400 bg-cyan-900/20 rounded-full border border-cyan-400/20">
+          <span className="inline-block py-1.5 px-4 mb-4 text-[11px] text-cyan-400 bg-cyan-900/20 rounded-full border border-cyan-400/20">
             ACADEMIC JOURNEY
           </span>
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
+          <h2 className="mb-2 text-center text-[22px] font-bold leading-snug tracking-wide sm:text-[26px] md:text-[36px]">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
               My Education
             </span>
@@ -101,7 +101,7 @@ const Education = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             viewport={{ once: true }}
           />
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="mt-2 text-[13px] leading-relaxed tracking-wide text-slate-300 md:text-[14px] max-w-2xl mx-auto">
             The foundation of my technical expertise and problem-solving skills
           </p>
         </motion.div>

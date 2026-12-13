@@ -1,109 +1,73 @@
 import { motion } from "framer-motion";
-import { FaReact, FaNodeJs, FaDatabase, FaTools, FaPhp, FaLaravel } from "react-icons/fa";
+import { FaTools, FaDatabase, FaPython, FaBrain, FaChartLine } from "react-icons/fa";
 import { 
-  SiJavascript, 
-  SiHtml5, 
-  SiCss3, 
-  SiTailwindcss, 
-  SiRedux, 
-  SiExpress, 
-  SiMongodb, 
-  SiPostman, 
-  SiVite, 
+  SiPython, 
+  SiTensorflow, 
+  SiPytorch, 
+  SiScikitlearn, 
+  SiPandas, 
+  SiNumpy, 
+  SiJupyter, 
+  SiHuggingface, 
+  SiOpenai, 
+  SiMysql, 
+  SiPostgresql,
   SiGithub,
   SiGit,
-  SiTypescript,
-  SiNextdotjs,
-  SiGraphql,
-  SiDocker,
-  SiFirebase,
-  SiVercel,
-  SiMysql,
-  SiBootstrap, 
-  SiCanva,
-  SiFigma,
-  SiPostgresql, 
-  SiApollographql, 
-  SiPrisma,
-  SiWordpress 
+  SiGooglecolab,
+  SiKeras,
+  SiOpencv
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
-import { SiOpenai } from "react-icons/si"; // for ChatGPT icon
-import { TbBrandOpenai } from "react-icons/tb"; // alternate ChatGPT icon
-
 
 const Skills = () => {
   const skills = {
-    "Frontend Mastery": [
-      { name: "HTML5", icon: <SiHtml5 className="text-orange-500" />, level: 95 },
-      { name: "CSS3", icon: <SiCss3 className="text-blue-500" />, level: 90 },
-      { name: "JavaScript", icon: <SiJavascript className="text-yellow-400" />, level: 92 },
-      { name: "TypeScript", icon: <SiTypescript className="text-blue-600" />, level: 85 },
-      { name: "React.js", icon: <FaReact className="text-cyan-500" />, level: 90 },
-      { name: "Next.js", icon: <SiNextdotjs className="text-white" />, level: 80 },
-      { name: "Tailwind CSS", icon: <SiTailwindcss className="text-cyan-400" />, level: 88 },
-      { name: "Redux", icon: <SiRedux className="text-purple-500" />, level: 85 },
-      { name: "Bootstrap", icon: <SiBootstrap className="text-purple-600" />, level: 82 },
-      { name: "Canva", icon: <SiCanva className="text-blue-400" />, level: 75 },
-      { name: "Figma", icon: <SiFigma className="text-pink-500" />, level: 78 },
+    "AI/ML Core": [
+      { name: "Python", icon: <SiPython className="text-yellow-400" />, level: 92 },
+      { name: "NumPy", icon: <SiNumpy className="text-blue-500" />, level: 88 },
+      { name: "Pandas", icon: <SiPandas className="text-purple-500" />, level: 90 },
+      { name: "Scikit-Learn", icon: <SiScikitlearn className="text-orange-500" />, level: 85 },
+      { name: "Matplotlib", icon: <FaChartLine className="text-green-400" />, level: 80 },
+      { name: "OpenCV", icon: <SiOpencv className="text-red-500" />, level: 75 },
     ],
-    "Backend Expertise": [
-      { name: "Node.js", icon: <FaNodeJs className="text-green-500" />, level: 88 },
-      { name: "Express.js", icon: <SiExpress className="text-gray-100" />, level: 85 },
-      { name: "PHP", icon: <FaPhp className="text-purple-400" />, level: 80 },
-      { name: "Laravel", icon: <FaLaravel className="text-red-500" />, level: 75 },
-      { name: "MySQL", icon: <SiMysql className="text-blue-400" />, level: 82 },
-      { name: "MongoDB", icon: <SiMongodb className="text-green-600" />, level: 82 },
-      { name: "PostgreSQL", icon: <SiPostgresql className="text-blue-600" />, level: 80 },
-      { name: "GraphQL", icon: <SiGraphql className="text-pink-500" />, level: 75 },
-      { name: "Apollo Server", icon: <SiApollographql className="text-indigo-500" />, level: 72 }, // ✅ added
-      { name: "Prisma ORM", icon: <SiPrisma className="text-white" />, level: 78 },  
-      { name: "REST API", icon: <FaDatabase className="text-blue-400" />, level: 90 }
+    "Deep Learning & NLP": [
+      { name: "TensorFlow", icon: <SiTensorflow className="text-orange-500" />, level: 85 },
+      { name: "PyTorch", icon: <SiPytorch className="text-red-500" />, level: 80 },
+      { name: "Keras", icon: <SiKeras className="text-red-500" />, level: 82 },
+      { name: "Hugging Face", icon: <SiHuggingface className="text-yellow-500" />, level: 78 },
+      { name: "OpenAI API", icon: <SiOpenai className="text-white" />, level: 88 },
+      { name: "NLP", icon: <FaBrain className="text-pink-400" />, level: 85 },
     ],
-    "DevOps & Tools": [
-      { name: "Git", icon: <SiGit className="text-orange-500" />, level: 90 },
-      { name: "GitHub", icon: <SiGithub className="text-gray-100" />, level: 85 },
-
-      { name: "Firebase", icon: <SiFirebase className="text-yellow-500" />, level: 75 },
-      { name: "Vercel", icon: <SiVercel className="text-white" />, level: 80 },
-      { name: "Vite", icon: <SiVite className="text-yellow-500" />, level: 80 },
-      { name: "Postman", icon: <SiPostman className="text-orange-400" />, level: 85 },
+    "Data & Tools": [
+      { name: "Jupyter", icon: <SiJupyter className="text-orange-400" />, level: 90 },
+      { name: "Google Colab", icon: <SiGooglecolab className="text-orange-500" />, level: 88 },
+      { name: "SQL (MySQL)", icon: <SiMysql className="text-blue-400" />, level: 80 },
+      { name: "PostgreSQL", icon: <SiPostgresql className="text-blue-600" />, level: 75 },
+      { name: "Git", icon: <SiGit className="text-orange-500" />, level: 85 },
+      { name: "GitHub", icon: <SiGithub className="text-gray-100" />, level: 88 },
       { name: "VS Code", icon: <VscVscode className="text-blue-500" />, level: 95 },
-
-      // ✅ Newly added
-      { name: "ChatGPT", icon: <TbBrandOpenai className="text-emerald-400" />, level: 85 },
-      { name: "DeepSeek", icon: <TbBrandOpenai  className="text-purple-400" />, level: 70 },
-      { name: "WordPress", icon: <SiWordpress className="text-blue-500" />, level: 75 },
     ]
   };
 
   const categoryIcons = {
-    "Frontend Mastery": <FaReact className="text-cyan-400" />,
-    "Backend Expertise": <FaNodeJs className="text-green-400" />,
-    "DevOps & Tools": <FaTools className="text-yellow-400" />
+    "AI/ML Core": <FaPython className="text-yellow-400" />,
+    "Deep Learning & NLP": <FaBrain className="text-pink-400" />,
+    "Data & Tools": <FaChartLine className="text-cyan-400" />
   };
 
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.3
-      }
+      transition: { staggerChildren: 0.1, delayChildren: 0.3 }
     }
   };
 
   const cardVariants = {
     hidden: { opacity: 0, y: 50 },
     visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        type: "spring",
-        stiffness: 100
-      }
+      opacity: 1, y: 0,
+      transition: { duration: 0.6, type: "spring", stiffness: 100 }
     },
     hover: {
       y: -10,
@@ -113,31 +77,15 @@ const Skills = () => {
 
   const skillItemVariants = {
     hidden: { opacity: 0, scale: 0.8 },
-    visible: {
-      opacity: 1,
-      scale: 1,
-      transition: {
-        duration: 0.3
-      }
-    },
-    hover: {
-      y: -5,
-      scale: 1.05,
-      transition: {
-        duration: 0.2
-      }
-    }
+    visible: { opacity: 1, scale: 1, transition: { duration: 0.3 } },
+    hover: { y: -5, scale: 1.05, transition: { duration: 0.2 } }
   };
 
   const progressBarVariants = {
     hidden: { width: 0 },
     visible: (level) => ({
       width: `${level}%`,
-      transition: {
-        duration: 1.5,
-        type: "spring",
-        damping: 10
-      }
+      transition: { duration: 1.5, type: "spring", damping: 10 }
     })
   };
 
@@ -162,10 +110,10 @@ const Skills = () => {
           viewport={{ once: true, margin: "-100px" }}
           className="text-center mb-20"
         >
-          <span className="inline-block py-1.5 px-4 mb-4 text-sm font-medium text-cyan-400 bg-cyan-900/20 rounded-full border border-cyan-400/20">
+          <span className="inline-block py-1.5 px-4 mb-4 text-[11px] text-cyan-400 bg-cyan-900/20 rounded-full border border-cyan-400/20">
             TECHNICAL EXPERTISE
           </span>
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
+          <h2 className="mb-2 text-center text-[22px] font-bold leading-snug tracking-wide sm:text-[26px] md:text-[36px]">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
               My Skills
             </span> & <span className="text-white">Technologies</span>
@@ -181,9 +129,9 @@ const Skills = () => {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ delay: 0.5 }}
-            className="text-gray-400 text-lg max-w-2xl mx-auto"
+            className="mt-2 text-[13px] leading-relaxed tracking-wide text-slate-300 md:text-[14px] max-w-2xl mx-auto"
           >
-            The tools and technologies I use to bring ideas to life
+            The tools and technologies I use to build intelligent systems
           </motion.p>
         </motion.div>
 
@@ -262,28 +210,28 @@ const Skills = () => {
           <div className="relative z-10">
             <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
               <FaTools className="text-cyan-400" />
-              <span>My Preferred Tech Stack</span>
+              <span>My Preferred AI/ML Stack</span>
             </h3>
             <div className="flex flex-wrap gap-4">
               <div className="flex items-center gap-2 px-4 py-2 bg-gray-800/50 rounded-lg border border-gray-700">
-                <FaReact className="text-cyan-500 text-xl" />
-                <span>React Ecosystem</span>
+                <SiPython className="text-yellow-400 text-xl" />
+                <span>Python Ecosystem</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-gray-800/50 rounded-lg border border-gray-700">
-                <FaNodeJs className="text-green-500 text-xl" />
-                <span>Node.js Runtime</span>
+                <SiTensorflow className="text-orange-500 text-xl" />
+                <span>TensorFlow & Keras</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-gray-800/50 rounded-lg border border-gray-700">
-                <FaLaravel className="text-red-500 text-xl" />
-                <span>Laravel Framework</span>
+                <SiPytorch className="text-red-500 text-xl" />
+                <span>PyTorch</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-gray-800/50 rounded-lg border border-gray-700">
-                <SiFirebase className="text-yellow-500 text-xl" />
-                <span>Firebase Services</span>
+                <SiHuggingface className="text-yellow-500 text-xl" />
+                <span>Hugging Face</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-gray-800/50 rounded-lg border border-gray-700">
-                <SiVercel className="text-white text-xl" />
-                <span>Vercel Hosting</span>
+                <SiOpenai className="text-white text-xl" />
+                <span>OpenAI API</span>
               </div>
             </div>
           </div>

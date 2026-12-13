@@ -40,10 +40,10 @@ const Contact = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 sm:mb-16 md:mb-20"
         >
-          <span className="inline-block py-1.5 px-4 mb-3 sm:mb-4 text-xs sm:text-sm font-medium text-cyan-400 bg-cyan-900/20 rounded-full border border-cyan-400/20">
+          <span className="inline-block py-1.5 px-4 mb-4 text-[11px] text-cyan-400 bg-cyan-900/20 rounded-full border border-cyan-400/20">
             GET IN TOUCH
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6">
+          <h2 className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
               Contact Me
             </span>
@@ -55,7 +55,7 @@ const Contact = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             viewport={{ once: true }}
           />
-          <p className="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto px-2 sm:px-0">
+          <p className="mt-2 text-[13px] leading-relaxed tracking-wide text-slate-300 md:text-[14px] max-w-2xl mx-auto">
             Have a project in mind or want to collaborate? I'd love to hear from you!
           </p>
         </motion.div>
@@ -107,7 +107,7 @@ const Contact = () => {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 type="submit"
-                className="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-medium py-2.5 sm:py-3.5 rounded-lg transition-all shadow-lg hover:shadow-cyan-500/30 flex items-center justify-center gap-2 text-sm sm:text-base"
+                className="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white py-2.5 sm:py-3.5 rounded-lg transition-all shadow-lg hover:shadow-cyan-500/30 flex items-center justify-center gap-2 text-sm sm:text-base"
               >
                 <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
@@ -145,7 +145,7 @@ const Contact = () => {
                       href="mailto:vishalsaini5678niwarkhas@gmail.com" 
                       className="text-white no-underline hover:text-cyan-400 transition-colors text-sm sm:text-base"
                     >
-                      vishalsaini5678niwarkhas@gmail.com
+                      ncha67689@gmail.com
                     </a>
                   </div>
                 </motion.div>
@@ -163,7 +163,7 @@ const Contact = () => {
                       href="tel:7505784698" 
                       className="text-white no-underline hover:text-cyan-400 transition-colors text-sm sm:text-base"
                     >
-                      +91 7505784698
+                      +91 9720375551
                     </a>
                   </div>
                 </motion.div>
@@ -178,7 +178,7 @@ const Contact = () => {
                   <div>
                     <h4 className="text-gray-400 text-xs sm:text-sm font-medium">Current Location</h4>
                     <p className="text-white text-sm sm:text-base">
-                      Malout Punjab, India
+                      Haryana, India
                     </p>
                   </div>
                 </motion.div>
@@ -194,7 +194,7 @@ const Contact = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                 <motion.a
                   whileHover={{ y: -3 }}
-                  href="https://github.com/nickfree4437x"
+                  href="https://github.com/aniket972037"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center no-underline gap-2 sm:gap-3 bg-gray-800/50 hover:bg-gray-800/50 px-4 sm:px-5 py-2 sm:py-3 rounded-lg border border-gray-700 transition-all text-sm sm:text-base"
@@ -205,7 +205,7 @@ const Contact = () => {
                 
                 <motion.a
                   whileHover={{ y: -3 }}
-                  href="https://www.linkedin.com/in/vishalkumarji/"
+                  href="https://www.linkedin.com/in/aniket9720"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center no-underline gap-2 sm:gap-3 bg-gray-800/50 hover:bg-gray-800/50 px-4 sm:px-5 py-2 sm:py-3 rounded-lg border border-gray-700 transition-all text-sm sm:text-base"
