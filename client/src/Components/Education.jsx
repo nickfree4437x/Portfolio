@@ -5,7 +5,7 @@ import { useInView } from "framer-motion";
 const educationData = [
   {
     degree: "Bachelor of Technology (B.Tech)",
-    stream: "AI/ML",
+    stream: "Artificial Intelligence & Machine Learning",
     college: "CGC University, Mohali",
     year: "2021 - 2025",
     icon: "🎓",
@@ -39,7 +39,7 @@ const educationData = [
     icon: "🏫",
     description: "Achieved 86% in UP Board examinations with A1 grade in all subjects.",
     highlights: [
-      "Perfect score in Mathematics and Science",
+      "School Topper",
       "Winner of Inter-School Quiz Competition",
       "Active participant in STEM workshops"
     ],

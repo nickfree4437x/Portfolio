@@ -61,11 +61,12 @@ const Hero = () => {
         </motion.div>
       </div>
 
-      <div className="container mx-auto mt-10 px-6 flex flex-col md:flex-row items-center justify-center min-h-screen pt-24 md:pt-0 relative z-10">
+      {/* 🚨 YAHAN flex-col-reverse LAGA DIYA HAI MOBILE KE LIYE */}
+      <div className="container mx-auto mt-10 px-6 flex flex-col-reverse md:flex-row items-center justify-center min-h-screen pt-24 md:pt-0 relative z-10">
         
-        {/* Left: Text Content */}
+        {/* Left: Text Content (Mobile pe niche aayega) */}
         <motion.div
-          className="md:w-1/2 text-center md:text-left"
+          className="md:w-1/2 text-center md:text-left mt-12 md:mt-0"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -135,7 +136,7 @@ const Hero = () => {
               and create meaningful change.
             </motion.p>
 
-            {/* 🚨 TECH STACK BADGES (UPDATED) */}
+            {/* TECH STACK BADGES */}
             <motion.div 
               className="flex flex-wrap gap-2 mt-8 justify-center"
               initial={{ opacity: 0 }}
@@ -163,7 +164,7 @@ const Hero = () => {
               ))}
             </motion.div>
 
-            {/* CTA Buttons (Center me) */}
+            {/* CTA Buttons */}
             <motion.div 
               className="flex flex-wrap gap-4 mt-10 justify-center"
               initial={{ opacity: 0 }}
@@ -184,15 +185,15 @@ const Hero = () => {
               <motion.a
                 whileHover={{ scale: 1.05, boxShadow: "0 0 15px rgba(34, 211, 238, 0.2)" }}
                 whileTap={{ scale: 0.95 }}
-                href="#projects"
+                href="#experience"
                 className="px-8 py-2.5 border-2 no-underline border-cyan-400 text-cyan-400 rounded-lg hover:bg-cyan-400/10 transition-all duration-300 flex items-center gap-3 group"
               >
                 <FaCode className="group-hover:animate-pulse" />
-                <span>My Projects</span>
+                <span>My Experience</span>
               </motion.a>
             </motion.div>
 
-            {/* Social Icons (Center me) */}
+            {/* Social Icons */}
             <motion.div 
               className="flex space-x-6 mt-12 justify-center"
               initial={{ opacity: 0 }}
@@ -227,17 +228,16 @@ const Hero = () => {
           </motion.div>
         </motion.div>
 
-        {/* Right: Profile Image */}
+        {/* Right: Profile Image (Mobile pe upar aayega) */}
         <motion.div
-          className="md:w-1/2 mt-16 md:mt-0 flex justify-center relative"
+          className="md:w-1/2 flex justify-center relative mb-8 md:mb-0"
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
-          <div className="relative group">
+          <div className="relative group mt-8 md:mt-0">
             <div className="absolute -inset-4 rounded-full bg-gradient-to-r from-cyan-400 to-blue-600 opacity-20 blur-xl group-hover:opacity-30 transition-opacity duration-500 animate-pulse"></div>
             
-            {/* 🚨 PROFILE FLOATING ICONS (UPDATED) */}
             {[
               { icon: <SiPython className="text-yellow-400" />, position: "top-0 left-0" },
               { icon: <FaBrain className="text-pink-400" />, position: "top-0 right-0" },
@@ -276,29 +276,6 @@ const Hero = () => {
         </motion.div>
       </div>
 
-      {/* Scroll Down Indicator */}
-      {/* <motion.div 
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1.5 }}
-      >
-        <a href="#about" className="text-gray-400 no-underline hover:text-cyan-400 transition-colors flex flex-col items-center group">
-          <motion.span 
-            className="text-sm mb-1"
-            animate={{ y: [0, 5, 0] }}
-            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          >
-            Explore More
-          </motion.span>
-          <motion.div
-            animate={{ y: [0, 10, 0] }}
-            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <FaArrowDown className="text-xl group-hover:text-cyan-400" />
-          </motion.div>
-        </a>
-      </motion.div> */}
     </section>
   );
 };
