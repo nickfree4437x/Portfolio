@@ -61,10 +61,9 @@ const Hero = () => {
         </motion.div>
       </div>
 
-      {/* 🚨 YAHAN flex-col-reverse LAGA DIYA HAI MOBILE KE LIYE */}
       <div className="container mx-auto mt-10 px-6 flex flex-col-reverse md:flex-row items-center justify-center min-h-screen pt-24 md:pt-0 relative z-10">
         
-        {/* Left: Text Content (Mobile pe niche aayega) */}
+        {/* Left: Text Content */}
         <motion.div
           className="md:w-1/2 text-center md:text-left mt-12 md:mt-0"
           initial={{ opacity: 0, y: 40 }}
@@ -136,7 +135,7 @@ const Hero = () => {
               and create meaningful change.
             </motion.p>
 
-            {/* TECH STACK BADGES */}
+            {/* TECH STACK BADGES (NLP ko AI/ML kar diya) */}
             <motion.div 
               className="flex flex-wrap gap-2 mt-8 justify-center"
               initial={{ opacity: 0 }}
@@ -145,7 +144,7 @@ const Hero = () => {
             >
               {[
                 { icon: <SiPython className="text-yellow-400" />, name: "Python" },
-                { icon: <FaBrain className="text-pink-400" />, name: "NLP" },
+                { icon: <FaBrain className="text-pink-400" />, name: "AI/ML" },
                 { icon: <SiJupyter className="text-orange-400" />, name: "Jupyter" },
                 { icon: <SiOpenai className="text-white" />, name: "OpenAI" },
                 { icon: <FaNetworkWired className="text-blue-400" />, name: "Deep Learning" },
@@ -228,7 +227,7 @@ const Hero = () => {
           </motion.div>
         </motion.div>
 
-        {/* Right: Profile Image (Mobile pe upar aayega) */}
+        {/* Right: Profile Image */}
         <motion.div
           className="md:w-1/2 flex justify-center relative mb-8 md:mb-0"
           initial={{ opacity: 0, scale: 0.8 }}

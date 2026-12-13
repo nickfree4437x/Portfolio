@@ -117,7 +117,7 @@ const About = () => {
                       My journey began with a deep curiosity about how machines can learn and make decisions. What started as exploring basic algorithms soon became a passion for building intelligent systems that solve real-world problems.
                     </p>
                     <p>
-                      I'm <span className="text-cyan-400 font-medium">Aniket Kumar</span>, an AIML Trainer and Project Officer who has transformed that curiosity into a career. I've had the privilege to train hundreds of students and lead impactful social programs.
+                      I'm <span className="text-cyan-400 font-medium">Aniket Kumar</span>, an AIML Trainer and Project Officer who has transformed that curiosity into a career. I've had the privilege to train thousands of students and lead impactful social programs.
                     </p>
                     <p>
                       Every training session and project is an opportunity to empower others with future-ready skills and create meaningful change in society.

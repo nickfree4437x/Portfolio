@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { FaTools, FaDatabase, FaPython, FaBrain, FaChartLine } from "react-icons/fa";
+import { FaTools, FaDatabase, FaPython, FaBrain, FaChartLine, FaRobot, FaCogs } from "react-icons/fa";
 import { 
   SiPython, 
   SiTensorflow, 
@@ -23,6 +23,8 @@ import { VscVscode } from "react-icons/vsc";
 const Skills = () => {
   const skills = {
     "AI/ML Core": [
+      { name: "Artificial Intelligence", icon: <FaRobot className="text-cyan-400" />, level: 90 },
+      { name: "Machine Learning", icon: <FaCogs className="text-blue-400" />, level: 88 },
       { name: "Python", icon: <SiPython className="text-yellow-400" />, level: 92 },
       { name: "NumPy", icon: <SiNumpy className="text-blue-500" />, level: 88 },
       { name: "Pandas", icon: <SiPandas className="text-purple-500" />, level: 90 },
